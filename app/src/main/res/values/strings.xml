@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">مساعد الكفيف</string>
+    <string name="service_desc">يستقبل ضغطات أزرار الصوت للتحكم بالمكالمات والأوامر دون لمس الشاشة. يعمل بدون إنترنت.</string>
+</resources>
